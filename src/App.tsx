@@ -255,7 +255,7 @@ function App() {
       <div className="bg-slate-950 text-slate-100 antialiased">
         <Navbar />
         <div className="min-h-screen bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.16),_transparent_32%),linear-gradient(180deg,_#020617_0%,_#050f24_100%)]">
-          <header className="mx-auto flex max-w-7xl flex-col gap-6 px-3 sm:px-8 lg:px-12 pt-20 pb-6 sm:pt-28">
+          <header className="mx-auto flex max-w-[1440px] flex-col gap-6 px-3 sm:px-8 lg:px-12 pt-20 pb-6 sm:pt-28">
             {/* Hero Section */}
             <section id="home" className="relative pt-4 pb-12 sm:pt-6 lg:pt-8 lg:pb-16 overflow-hidden">
               {/* Ambient Background Glows */}
@@ -374,7 +374,7 @@ function App() {
             </section>
           </header>
 
-          <main className="mx-auto max-w-7xl px-3 sm:px-8 lg:px-12 pb-8 overflow-hidden space-y-12 sm:space-y-16">
+          <main className="mx-auto max-w-[1440px] px-3 sm:px-8 lg:px-12 pb-8 overflow-hidden space-y-12 sm:space-y-16">
             {/* About Section */}
             <section id="about" className="scroll-mt-28 space-y-6 sm:space-y-8 rounded-2xl sm:rounded-[2.5rem] border border-slate-800/80 bg-slate-900/60 p-4 sm:p-10 lg:p-12 shadow-2xl shadow-slate-950/20 backdrop-blur-xl transition-all duration-300 hover:border-slate-700/80">
               <div className="flex flex-col gap-3">
