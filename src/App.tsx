@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { Helmet } from 'react-helmet-async';
 import Navbar from './components/Navbar';
+import BackgroundCanvas from './components/BackgroundCanvas';
+import AIAssistantModal from './components/AIAssistantModal';
 import devIllustration from './assets/developer_illustration.png';
 
 function App() {
@@ -252,7 +254,8 @@ function App() {
         <meta name="keywords" content="laravel, React, PHP, Nodejs, Riddhi Padsala, portfolio, Full stack Developer, Full stack laravel developer" />
         <meta name="author" content="Riddhi Padsala" />
       </Helmet>
-      <div className="bg-slate-950 text-slate-100 antialiased">
+      <div className="bg-slate-950 text-slate-100 antialiased relative overflow-hidden">
+        <BackgroundCanvas />
         <Navbar />
         <div className="min-h-screen bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.16),_transparent_32%),linear-gradient(180deg,_#020617_0%,_#050f24_100%)]">
           <header className="mx-auto flex max-w-[1440px] flex-col gap-6 px-3 sm:px-8 lg:px-12 pt-20 pb-6 sm:pt-28">
@@ -1077,13 +1080,41 @@ function App() {
             </section>
 
             {/* Footer Section */}
-            <footer className="mt-4 border-t border-slate-800/80 pt-4 pb-4">
-              <div className="flex items-center justify-center text-center text-xs text-slate-400">
-                <p>© 2026 Riddhi Padsala. All rights reserved. Crafted with clean code & modern aesthetics.</p>
+            <footer className="mt-6 border-t border-slate-800/80 pt-6 pb-6">
+              <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                {/* Brand Logo & Monogram */}
+                <a
+                  href="#home"
+                  className="group flex items-center gap-2.5 transition-opacity hover:opacity-90"
+                >
+                  <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-400 via-blue-500 to-indigo-600 font-black text-slate-950 text-[10px] shadow-sm">
+                    RP
+                  </div>
+                  <span className="font-bold text-slate-200 text-xs group-hover:text-cyan-300 transition-colors">
+                    Riddhi Padsala
+                  </span>
+                </a>
+
+                {/* Copyright Text */}
+                <p className="text-center">© 2026 Riddhi Padsala. All rights reserved. Crafted with clean code & modern aesthetics.</p>
+
+                {/* Back to Top Button with Logo Badge */}
+                <a
+                  href="#home"
+                  className="group inline-flex items-center gap-2 rounded-xl border border-slate-800/90 bg-slate-900/90 px-3.5 py-1.5 text-xs font-semibold text-slate-300 shadow-md backdrop-blur-md transition-all duration-300 hover:border-cyan-500/50 hover:bg-slate-850 hover:text-cyan-300 hover:scale-105 active:scale-95"
+                >
+                  <div className="flex h-5 w-5 items-center justify-center rounded-md bg-cyan-500/10 text-cyan-400 group-hover:bg-cyan-500 group-hover:text-slate-950 transition-all">
+                    <svg className="w-3 h-3 transition-transform duration-300 group-hover:-translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+                    </svg>
+                  </div>
+                  <span>Back to Top</span>
+                </a>
               </div>
             </footer>
           </main>
         </div>
+        <AIAssistantModal />
       </div>
     </>
   )
