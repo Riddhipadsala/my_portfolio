@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import Navbar from './components/Navbar';
 import BackgroundCanvas from './components/BackgroundCanvas';
 import AIAssistantModal from './components/AIAssistantModal';
+import ProfileCard from './components/ProfileCard/ProfileCard';
 import devIllustration from './assets/developer_illustration.png';
 
 function App() {
@@ -280,8 +281,7 @@ function App() {
                   {/* Main Headline & Subtitle */}
                   <div className="space-y-4">
                     <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.2] sm:leading-[1.15] break-words">
-                      Building <span className="bg-gradient-to-r from-cyan-400 via-sky-300 to-blue-500 bg-clip-text text-transparent drop-shadow-sm">Modern Web Experiences</span> with Clean Code
-                    </h1>
+                      Hi, I'm <span className="bg-gradient-to-r from-cyan-400 via-sky-300 to-blue-500 bg-clip-text text-transparent drop-shadow-sm">Riddhi Padsala</span><br></br>Turning Ideas Into Digital Experiences.</h1>
                     <p className="max-w-2xl text-sm sm:text-lg leading-relaxed text-slate-300 font-normal">
                       Experienced Full Stack Developer passionate about creating intelligent systems and scalable web applications. Expertise in <span className="text-cyan-300 font-semibold">Laravel</span>, <span className="text-cyan-300 font-semibold">React.js</span>, <span className="text-cyan-300 font-semibold">Node.js</span>, and Express with strong skills in frontend UI design and backend REST API development.
                     </p>
@@ -339,16 +339,24 @@ function App() {
 
                   <div className="relative w-full max-w-md rounded-[2.5rem] border border-slate-800/80 bg-slate-900/80 p-6 shadow-2xl shadow-slate-950/50 backdrop-blur-xl sm:p-8">
 
-                    {/* Profile Picture Frame with Gradient Halo */}
-                    <div className="relative overflow-hidden rounded-[2rem] p-[2px] bg-gradient-to-b from-cyan-400 via-blue-500 to-indigo-600 shadow-xl shadow-cyan-500/20">
-                      <div className="overflow-hidden rounded-[calc(2rem-2px)] bg-slate-950">
-                        <img
-                          src="./riddhi_pic2.png"
-                          alt="Riddhi Padsala - Full Stack Laravel Developer"
-                          className="h-56 w-full object-cover object-[center_40%] sm:h-72 transition-transform duration-500 hover:scale-105"
-                        />
-                      </div>
-                    </div>
+                    {/* Profile Picture Frame with Interactive 3D ProfileCard UI */}
+                    <ProfileCard
+                      avatarUrl="./riddhi_pic2.png"
+                      alt="Riddhi Padsala - Full Stack Laravel Developer"
+                      holo={0}
+                      glare={0}
+                      tiltStrength={12}
+                      parallax={8}
+                      radius={24}
+                      enableTilt
+                      intro
+                      showUserInfo={false}
+                      behindGlowEnabled={false}
+                      enableMobileTilt={false}
+                      theme="dark"
+                      className="h-72 sm:h-80"
+                      imagePosition="center 20%"
+                    />
 
                     {/* Profile Details Card Footer */}
                     <div className="mt-6 rounded-2xl border border-slate-800/80 bg-slate-950/70 p-5 text-center shadow-inner">
@@ -736,7 +744,7 @@ function App() {
                       Featured <span className="bg-gradient-to-r from-cyan-400 via-sky-300 to-blue-500 bg-clip-text text-transparent">Projects & Solutions</span>
                     </h2>
                     <p className="mt-2 text-sm text-slate-400 max-w-2xl">
-                      Real-world enterprise e-commerce platforms, full-stack web applications, and intelligent management systems built with modern code.
+                      Real-world online stores, booking marketplaces, and visitor platforms built to be fast, reliable, and easy for anyone to use.
                     </p>
                   </div>
                 </div>
@@ -750,7 +758,7 @@ function App() {
                   <div className="space-y-5">
                     <div className="flex items-center justify-between">
                       <span className="rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3.5 py-1 text-xs font-bold text-cyan-300">
-                        Laravel & E-Commerce
+                        Online Shopping Platform
                       </span>
                       <span className="text-2xl">🛒</span>
                     </div>
@@ -760,26 +768,26 @@ function App() {
                         Spencart E-Commerce Platform
                       </h3>
                       <p className="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
-                        A comprehensive dual B2B & B2C e-commerce platform with RESTful API architecture, customer storefronts, and a multi-module admin portal.
+                        A complete online shopping platform built for both wholesale business buyers and everyday retail customers, paired with an all-in-one store management dashboard.
                       </p>
                     </div>
 
                     <ul className="space-y-2.5 text-xs text-slate-300">
                       <li className="flex items-start gap-2.5">
                         <span className="text-cyan-400 mt-0.5 font-bold">▹</span>
-                        <span>Developed and maintained high-performance <strong>RESTful APIs</strong> using <strong>Laravel</strong> & <strong>MySQL</strong>.</span>
+                        <span><strong>Retail &amp; Wholesale Storefronts:</strong> Supports both individual shoppers (B2C) and bulk business orders (B2B) in one system.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-cyan-400 mt-0.5 font-bold">▹</span>
-                        <span>Built customer storefronts supporting dual <strong>B2B</strong> and <strong>B2C</strong> business models.</span>
+                        <span><strong>Fast Product &amp; Order Flow:</strong> Smooth browsing, cart updates, and reliable checkout connected to a fast backend engine.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-cyan-400 mt-0.5 font-bold">▹</span>
-                        <span>Designed full <strong>Admin Panel</strong> for product, order, customer, store & module management.</span>
+                        <span><strong>Easy Admin Control Panel:</strong> Store owners can manage products, customer accounts, orders, and store modules from one dashboard.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-cyan-400 mt-0.5 font-bold">▹</span>
-                        <span>Added custom admin modules, resolved bugs, and optimized query performance.</span>
+                        <span><strong>Speed &amp; Reliability Upgrades:</strong> Added new store features, fixed issues, and improved page loading speed.</span>
                       </li>
                     </ul>
                   </div>
@@ -798,7 +806,7 @@ function App() {
                   <div className="space-y-5">
                     <div className="flex items-center justify-between">
                       <span className="rounded-full border border-purple-500/30 bg-purple-500/10 px-3.5 py-1 text-xs font-bold text-purple-300">
-                        Laravel & Stripe Marketplace
+                        Chef Booking Marketplace
                       </span>
                       <span className="text-2xl">👨‍🍳</span>
                     </div>
@@ -808,26 +816,26 @@ function App() {
                         HireChef Marketplace Platform
                       </h3>
                       <p className="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
-                        A full-stack chef booking marketplace for customers to hire professional chefs for home events, featuring role-based portals, Stripe payments, and AI assistance.
+                        An online marketplace where families and event hosts can easily browse, book, and pay professional chefs for home parties and private events—with 24/7 AI chat support.
                       </p>
                     </div>
 
                     <ul className="space-y-2.5 text-xs text-slate-300">
                       <li className="flex items-start gap-2.5">
                         <span className="text-purple-400 mt-0.5 font-bold">▹</span>
-                        <span>Full-stack marketplace with role-based auth & dashboards for <strong>Customers, Chefs, and Admins</strong>.</span>
+                        <span><strong>Separate Portals for Everyone:</strong> Dedicated login &amp; dashboards for <strong>Customers</strong>, <strong>Chefs</strong>, and <strong>Admins</strong>.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-purple-400 mt-0.5 font-bold">▹</span>
-                        <span>Built chef onboarding, profile verification, cuisines, pricing & availability management.</span>
+                        <span><strong>Verified Chef Profiles:</strong> Hosts can view chef cuisines, pricing, reviews, and available dates before booking.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-purple-400 mt-0.5 font-bold">▹</span>
-                        <span>Developed booking scheduling & secure <strong>Stripe payments</strong> (advance/balance/refund workflows).</span>
+                        <span><strong>Safe Online Payments:</strong> Powered by <strong>Stripe</strong> to handle booking deposits, remaining balances, and automatic refunds.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-purple-400 mt-0.5 font-bold">▹</span>
-                        <span>Integrated <strong>AI-powered chatbot support</strong> using <strong>Flowise AI</strong> for customer guidance.</span>
+                        <span><strong>24/7 Smart Chat Helper:</strong> Built-in AI assistant that helps visitors choose chefs and answers booking questions instantly.</span>
                       </li>
                     </ul>
                   </div>
@@ -846,9 +854,9 @@ function App() {
                   <div className="space-y-5">
                     <div className="flex items-center justify-between">
                       <span className="rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3.5 py-1 text-xs font-bold text-cyan-300">
-                        React & Operations System
+                        Temple &amp; Visitor Portal
                       </span>
-                      <span className="text-2xl">⚡</span>
+                      <span className="text-2xl">🛕</span>
                     </div>
 
                     <div>
@@ -856,26 +864,26 @@ function App() {
                         Akshardham Management System
                       </h3>
                       <p className="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
-                        A React.js and Node.js-based web management platform handling operations, workflow tracking, and responsive interface using Supabase.
+                        A visitor-friendly temple management portal that helps devotees check daily crowd status before visiting, buy religious items online, and make donations effortlessly.
                       </p>
                     </div>
 
                     <ul className="space-y-2.5 text-xs text-slate-300">
                       <li className="flex items-start gap-2.5">
                         <span className="text-cyan-400 mt-0.5 font-bold">▹</span>
-                        <span>Responsive <strong>React.js</strong> frontend dashboard with modular reusable UI components.</span>
+                        <span><strong>Daily Crowd Status &amp; Management:</strong> Visitors can check whether the temple is crowded or peaceful on any day to plan a smooth darshan visit.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-cyan-400 mt-0.5 font-bold">▹</span>
-                        <span>Backend operations management system built with <strong>Node.js</strong> and <strong>Express</strong>.</span>
+                        <span><strong>Religious &amp; Spiritual Store:</strong> Devotees can browse and purchase religious books, pooja items, and devotional products online.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-cyan-400 mt-0.5 font-bold">▹</span>
-                        <span>Integrated real-time database sync and authentication via <strong>Supabase</strong>.</span>
+                        <span><strong>Online Donations &amp; Seva:</strong> Simple, transparent donation system allowing supporters to contribute securely from anywhere.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-cyan-400 mt-0.5 font-bold">▹</span>
-                        <span>Optimized frontend rendering and user interaction flows.</span>
+                        <span><strong>Clean, Mobile-Friendly Design:</strong> Easy-to-use layout with live updates and secure accounts for both visitors and temple staff.</span>
                       </li>
                     </ul>
                   </div>

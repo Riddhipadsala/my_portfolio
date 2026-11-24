@@ -14,7 +14,7 @@ export default function AIAssistantModal() {
     {
       id: '1',
       sender: 'bot',
-      text: "👋 Hi! I am Riddhi's AI Assistant. Ask me anything about Riddhi Padsala's experience, Laravel APIs, projects (Spencart, HireChef), or resume!",
+      text: "👋 Hi! I am Riddhi's AI Assistant. Ask me anything about Riddhi Padsala's experience, skills, projects (Spencart, HireChef, Akshardham), or resume!",
       timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
     },
   ])
@@ -34,6 +34,7 @@ export default function AIAssistantModal() {
     'What are Riddhi\'s core skills?',
     'Tell me about Spencart project',
     'Tell me about HireChef platform',
+    'Tell me about Akshardham project',
     'What is Riddhi\'s work experience?',
     'How can I contact Riddhi?',
   ]
@@ -45,10 +46,13 @@ export default function AIAssistantModal() {
       return "Riddhi Padsala specializes in Full Stack Web Development with Laravel, PHP, React.js, Node.js, Express, MySQL, Supabase, TypeScript, Tailwind CSS, and RESTful APIs."
     }
     if (q.includes('spencart') || q.includes('e-commerce') || q.includes('b2b')) {
-      return "Spencart is a comprehensive e-commerce platform supporting both B2B and B2C models, built with Laravel & MySQL RESTful APIs, customer store functionality, and multi-module admin panel."
+      return "Spencart is an online shopping platform for both wholesale business buyers (B2B) and individual retail shoppers (B2C), with fast product ordering and an all-in-one admin dashboard to manage products, customers, and orders."
     }
     if (q.includes('hirechef') || q.includes('chef') || q.includes('stripe')) {
-      return "HireChef is a full-stack chef booking marketplace platform for hiring home chefs, featuring role-based dashboards (Customers, Chefs, Admins), Stripe payments, advance/balance/refund workflows, and AI chatbot support!"
+      return "HireChef is a chef booking marketplace where families and hosts can hire professional chefs for home events—featuring separate portals for Customers, Chefs, and Admins, secure Stripe payments, and a 24/7 AI chat helper."
+    }
+    if (q.includes('akshardham') || q.includes('crowd') || q.includes('donation') || q.includes('temple')) {
+      return "The Akshardham Management System helps temple visitors check whether a particular day is crowded or peaceful, shop online for religious books and devotional items, and make secure online donations—all through an easy-to-use portal."
     }
     if (q.includes('experience') || q.includes('work') || q.includes('company') || q.includes('job')) {
       return "Riddhi has worked as a Laravel Full Stack Developer at Orpol Infotech (May 2026 – Present) and as an Intern + Employee at PlanicsDev Infotech LLP (Sep 2025 – Apr 2026)."
