@@ -537,39 +537,39 @@ function App() {
                 {/* Experience 1: Orpol Infotech */}
                 <article className="group relative">
                   {/* Timeline Bullet Node */}
-                  <div className="absolute -left-[23px] sm:-left-[39px] top-4 flex h-6 w-6 items-center justify-center rounded-full border-2 border-teal-400 bg-slate-950 shadow-[0_0_12px_rgba(45,212,191,0.6)] group-hover:bg-teal-400 transition-colors duration-300">
-                    <div className="h-2 w-2 rounded-full bg-teal-400 group-hover:bg-slate-950 transition-colors duration-300"></div>
+                  <div className="absolute -left-[23px] sm:-left-[39px] top-4 flex h-6 w-6 items-center justify-center rounded-full border-2 border-blue-400 bg-slate-950 shadow-[0_0_12px_rgba(45,212,191,0.6)] group-hover:bg-blue-400 transition-colors duration-300">
+                    <div className="h-2 w-2 rounded-full bg-blue-400 group-hover:bg-slate-950 transition-colors duration-300"></div>
                   </div>
 
-                  <div className="rounded-2xl sm:rounded-[2rem] border border-slate-800/90 bg-slate-950/80 p-4 sm:p-8 shadow-xl backdrop-blur-md transition-all duration-300 group-hover:border-teal-500/40 group-hover:shadow-2xl group-hover:shadow-teal-500/10 group-hover:-translate-y-1">
+                  <div className="rounded-2xl sm:rounded-[2rem] border border-slate-800/90 bg-slate-950/80 p-4 sm:p-8 shadow-xl backdrop-blur-md transition-all duration-300 group-hover:border-blue-500/40 group-hover:shadow-2xl group-hover:shadow-blue-500/10 group-hover:-translate-y-1">
                     {/* Card Top Header */}
                     <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-800/80 pb-5">
                       <div className="flex items-center gap-4">
                         {/* Logo Badge Container */}
-                        <div className="flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-2xl border border-teal-500/30 bg-white p-2 shadow-md shadow-teal-500/10 transition-transform duration-300 group-hover:scale-105 shrink-0">
-                          <img src="./orpol_logo.png" alt="Orpol Infotech Logo" className="max-h-full max-w-full object-contain rounded-xl" />
+                        <div className="flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-2xl border border-blue-500/30 bg-white p-2 shadow-md shadow-blue-500/10 transition-transform duration-300 group-hover:scale-105 shrink-0">
+                          <img src="./keylogic.svg" alt="Orpol Infotech Logo" className="max-h-full max-w-full object-contain rounded-xl" />
                         </div>
                         <div>
                           <div className="flex items-center gap-2 flex-wrap">
-                            <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight group-hover:text-teal-300 transition-colors">
-                              Orpol Infotech
+                            <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight group-hover:text-blue-300 transition-colors">
+                              Keylogic Infotech
                             </h3>
-                            <span className="rounded-full bg-teal-500/10 border border-teal-500/30 px-3 py-0.5 text-[11px] font-bold text-teal-300">
+                            <span className="rounded-full bg-blue-500/10 border border-blue-500/30 px-3 py-0.5 text-[11px] font-bold text-blue-300">
                               Current Role
                             </span>
                           </div>
                           <p className="text-xs sm:text-sm text-slate-400 font-medium mt-1 flex items-center gap-2">
-                            <span className="text-teal-400 font-semibold">Employee</span> • <span>Surat, Gujarat</span>
+                            <span className="text-blue-400 font-semibold">Employee</span> • <span>Surat, Gujarat</span>
                           </p>
                         </div>
                       </div>
 
                       <div className="flex items-center gap-2">
-                        <span className="inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/10 px-4 py-1.5 text-xs font-bold text-teal-300 shadow-inner">
-                          <svg className="w-3.5 h-3.5 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <span className="inline-flex items-center gap-2 rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-1.5 text-xs font-bold text-blue-300 shadow-inner">
+                          <svg className="w-3.5 h-3.5 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                             <path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                           </svg>
-                          May 2026 – Present
+                          Sep 2026 – Present
                         </span>
                       </div>
                     </div>
@@ -577,13 +577,13 @@ function App() {
                     {/* Achievements List */}
                     <ul className="mt-5 space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
                       <li className="flex items-start gap-3">
-                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-teal-500/10 text-teal-400 text-xs font-bold mt-0.5 border border-teal-500/20">
+                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/10 text-blue-400 text-xs font-bold mt-0.5 border border-blue-500/20">
                           ✓
                         </span>
                         <span>Assisted in developing and maintaining the <strong>Spencart</strong> project's REST API with <strong>Laravel</strong> and <strong>MySQL</strong>.</span>
                       </li>
                       <li className="flex items-start gap-3">
-                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-teal-500/10 text-teal-400 text-xs font-bold mt-0.5 border border-teal-500/20">
+                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/10 text-blue-400 text-xs font-bold mt-0.5 border border-blue-500/20">
                           ✓
                         </span>
                         <span>Implemented new features, optimized backend API endpoints, and resolved critical bugs to ensure smooth project functionality.</span>
@@ -593,8 +593,8 @@ function App() {
                     {/* Technology Tags */}
                     <div className="mt-6 pt-4 border-t border-slate-800/60 flex flex-wrap items-center gap-2">
                       <span className="text-xs font-semibold text-slate-400 mr-1 uppercase tracking-wider">Tech Used:</span>
-                      {['Spencart Project', 'Laravel REST API', 'MySQL', 'Feature Development', 'Bug Fixing'].map((tag) => (
-                        <span key={tag} className="rounded-xl border border-slate-800 bg-slate-900/90 px-3 py-1 text-xs font-medium text-slate-300 transition-colors group-hover:border-teal-500/30 group-hover:text-teal-200">
+                      {[ 'Laravel REST API', 'MySQL', 'Feature Development', 'Bug Fixing'].map((tag) => (
+                        <span key={tag} className="rounded-xl border border-slate-800 bg-slate-900/90 px-3 py-1 text-xs font-medium text-slate-300 transition-colors group-hover:border-blue-500/30 group-hover:text-blue-200">
                           {tag}
                         </span>
                       ))}
@@ -634,7 +634,7 @@ function App() {
                           <svg className="w-3.5 h-3.5 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                             <path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                           </svg>
-                          Sep 2025 – Apr 2026
+                          Sep 2025 – Aug 2026
                         </span>
                       </div>
                     </div>
