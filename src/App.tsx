@@ -985,19 +985,6 @@ function App() {
                       </div>
                     </a>
 
-                    {/* Phone Card */}
-                    <a href="tel:+918490008540" className="group rounded-2xl border border-slate-800/90 bg-slate-950/80 p-5 backdrop-blur-md transition-all duration-300 hover:border-cyan-500/40 hover:bg-slate-900/90 hover:-translate-y-1 shadow-lg">
-                      <div className="flex items-center gap-3">
-                        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 group-hover:scale-110 transition-transform">
-                          📞
-                        </div>
-                        <div>
-                          <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">Phone / WhatsApp</p>
-                          <p className="text-xs sm:text-sm font-semibold text-white mt-0.5">+91 84900 08540</p>
-                        </div>
-                      </div>
-                    </a>
-
                     {/* Location Card */}
                     <div className="group rounded-2xl border border-slate-800/90 bg-slate-950/80 p-5 backdrop-blur-md transition-all duration-300 hover:border-cyan-500/40 hover:bg-slate-900/90 shadow-lg">
                       <div className="flex items-center gap-3">
